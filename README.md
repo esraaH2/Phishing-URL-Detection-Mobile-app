@@ -95,12 +95,10 @@ git clone https://github.com/esraaH2/Phishing-URL-Detection-Mobile-app.git
 
 ### 3. Firebase setup
 Login, sign-up and cloud history use **Firebase Authentication** and **Cloud Firestore**.
-The repository already includes `app/google-services.json`, so the app builds and runs as-is against the project's Firebase backend.
-
-To use **your own** Firebase project instead:
+The Firebase config file (`app/google-services.json`) is **not** included in the repository, because it contains an API key. To build and run the app, connect it to your own Firebase project:
 1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
 2. Add an Android app with the package name `com.example.a199870_esra_hussein_ulrdetector`.
-3. Download `google-services.json` and replace `app/google-services.json`.
+3. Download `google-services.json` and place it at `app/google-services.json` (it is git-ignored).
 4. In **Authentication → Sign-in method**, enable **Email/Password**.
 5. Create a **Cloud Firestore** database. Scan history is stored under `users/{uid}/history`.
 
