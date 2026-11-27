@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase config (contains API key) - keep out of the repo
+app/google-services.json
